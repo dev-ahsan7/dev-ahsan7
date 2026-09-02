@@ -2,7 +2,7 @@
 <h3 align="center">Frontend Developer & Web Designer — Building high-performance, conversion-focused websites</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;WordPress+%26+Elementor+Specialist;React.js+Learner;Building+the+Web,+One+Site+at+a+Time&font=Fira%20Code&center=true&width=440&height=45&color=58A6FF&vCenter=true&size=22&pause=1200" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;React.js+Learner;Building+the+Web,+One+Site+at+a+Time&font=Fira%20Code&center=true&width=440&height=45&color=58A6FF&vCenter=true&size=22&pause=1200" alt="Typing SVG" />
 </p>
 
 <p align="center">
