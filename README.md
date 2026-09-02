@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/dev-ahsan7/dev-ahsan7/blob/33891171f8671dabc4b7a2491813bc1e265ba185/DevAhsan%20Banner.jpg?raw=true" alt="Ahsan Habib Banner" width="100%" />
+</div>
+
 <h1 align="center">Hi, I'm Ahsan Habib 👋</h1>
 <h3 align="center">Frontend Developer & Web Designer — Building high-performance, conversion-focused websites</h3>
 
