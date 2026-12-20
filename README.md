@@ -1,9 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.png">
   <img src="assets/cover-dark.png" width="100%" alt="Ahsan Habib, frontend developer. I design it, build it and ship it. Open to frontend roles.">
 </picture>
-
-<br>
+</p>
 
 I'm Ahsan, a frontend developer in Bangladesh who also designs. I work in **React, Next.js and TypeScript**, and I add the Node and MongoDB side when a product needs it. Since 2022 I've shipped 130+ websites for startups, agencies and local businesses.
 
