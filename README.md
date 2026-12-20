@@ -1,70 +1,82 @@
-<div align="center">
-  <img src="https://github.com/dev-ahsan7/dev-ahsan7/blob/33891171f8671dabc4b7a2491813bc1e265ba185/DevAhsan%20Banner.jpg?raw=true" alt="Ahsan Habib Banner" width="100%" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.png">
+  <img src="assets/cover-dark.png" width="100%" alt="Ahsan Habib, frontend developer. I design it, build it and ship it. Open to frontend roles.">
+</picture>
 
-<h1 align="center">Hi, I'm Ahsan Habib 👋</h1>
-<h3 align="center">Frontend Developer & Web Designer — Building high-performance, conversion-focused websites</h3>
+<br>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Frontend+Developer;React.js+Learner;Building+the+Web,+One+Site+at+a+Time&font=Fira%20Code&center=true&width=440&height=45&color=58A6FF&vCenter=true&size=22&pause=1200" alt="Typing SVG" />
-</p>
+I'm Ahsan, a frontend developer in Bangladesh who also designs. I work in **React, Next.js and TypeScript**, and I add the Node and MongoDB side when a product needs it. Since 2022 I've shipped 130+ websites for startups, agencies and local businesses.
 
-<p align="center">
-  <a href="https://dribbble.com/devahsan1" target="_blank"><img src="https://img.shields.io/badge/Dribbble-devahsan1-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/ashahsan" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-ashahsan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+**[Portfolio](https://www.devahsan.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/devahsan1/)** &nbsp;·&nbsp; **[Email](mailto:md.ahsan45ku@gmail.com)** &nbsp;·&nbsp; **[Book a 15-minute call](https://www.devahsan.com/contact)**
 
----
+<br>
 
-### 👨‍💻 About Me
+### Selected work
 
-- 🔭 I build **client-ready, conversion-focused websites**, mostly in **WordPress + Elementor**
-- 🌱 Currently leveling up in **React.js and modern frontend development**
-- 💬 Ask me about **JavaScript, React, HTML/CSS, WordPress/Elementor**
-- 📫 Reach me at **md.ahsan45ku@gmail.com**
-- ⚡ Fun fact: I enjoy turning complex problems into simple, beautiful digital experiences
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kerb-phi.vercel.app"><img src="assets/kerb.png" width="100%" alt="Kerb home page with a pickup price calculator"></a>
+      <br><br>
+      <b>Kerb</b><br>
+      Waste collection platform with customer, operator and admin dashboards, Stripe payments and an AI assistant.
+      <br><br>
+      <a href="https://kerb-phi.vercel.app">Live</a> · <a href="https://github.com/dev-ahsan7/kerb-client">Client</a> · <a href="https://github.com/dev-ahsan7/kerb-server">API</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://wedplan-red-nine.vercel.app"><img src="assets/wedplan.png" width="100%" alt="WedPlan home page for finding wedding vendors"></a>
+      <br><br>
+      <b>WedPlan</b><br>
+      Wedding marketplace where couples book vendors. Role-based access, admin approval and Stripe subscriptions.
+      <br><br>
+      <a href="https://wedplan-red-nine.vercel.app">Live</a> · <a href="https://github.com/dev-ahsan7/WedPlan">Client</a> · <a href="https://github.com/dev-ahsan7/wedplan-server">API</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lumora-dental-dun.vercel.app"><img src="assets/lumora.png" width="100%" alt="Lumora dental studio home page with open appointment times"></a>
+      <br><br>
+      <b>Lumora Dental</b><br>
+      Clinic site with working online booking: Google Calendar sync, email confirmations and an admin panel.
+      <br><br>
+      <a href="https://lumora-dental-dun.vercel.app">Live</a> · <a href="https://www.devahsan.com/work/lumora-dental">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ledgerly-rouge-three.vercel.app"><img src="assets/ledgerly.png" width="100%" alt="Ledgerly home page with a paid invoice split into salary, tax and savings"></a>
+      <br><br>
+      <b>Ledgerly</b><br>
+      Fintech marketing site with a payment-split calculator and a receipt-style design system.
+      <br><br>
+      <a href="https://ledgerly-rouge-three.vercel.app">Live</a> · <a href="https://github.com/dev-ahsan7/ledgerly">Code</a> · <a href="https://www.devahsan.com/work/ledgerly">Case study</a>
+    </td>
+  </tr>
+</table>
 
----
+<sub>Portfolio projects with fictional brands. Every demo is live.</sub>
 
-### 🛠️ Languages & Tools
+<br>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-</p>
+### Experience
 
----
+**Web developer, Sprinklenet** · 2025 to now<br>
+I build and maintain the website of an AI technology company, from page structure to performance.
 
-### 📊 GitHub Stats
+**Freelance designer and developer** · 2022 to now<br>
+130+ websites, rated 5.0 across 26 client reviews on [Fiverr](https://www.fiverr.com/gfxwithahsan).
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dev-ahsan7&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-ahsan7&layout=compact&hide_border=true" />
-</p>
+**Template creator, Framer Marketplace**<br>
+[19 published templates](https://www.framer.com/@dev-ahsan/) for agencies, real estate, finance and portfolios.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dev-ahsan7&hide_border=true" alt="GitHub Streak" />
-</p>
+<br>
 
----
+### Tools
 
-### 🤝 Connect With Me
+**Frontend** &nbsp; React, Next.js, TypeScript, Tailwind CSS, Framer Motion<br>
+**Backend** &nbsp; Node.js, Express, MongoDB, Better Auth, Stripe<br>
+**Design** &nbsp; Figma, Framer, WordPress
 
-<p align="left">
-  <a href="https://twitter.com/dev_ahsan1" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dev_ahsan1" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/ashahsan" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ashahsan" height="30" width="40" /></a>
-  <a href="https://dribbble.com/devahsan1" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="devahsan1" height="30" width="40" /></a>
-</p>
+<br>
 
-<!-- <p align="center">⭐️ From <a href="https://ashahsan.com/">Ahsan Habib</a></p> -->
+### Hiring?
+
+I'm open to frontend roles and freelance projects. [Email me](mailto:md.ahsan45ku@gmail.com) or [book a 15-minute call](https://www.devahsan.com/contact).
